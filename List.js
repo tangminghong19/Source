@@ -9,3 +9,21 @@ function drop(xs, n) {
         ? xs
         : drop(tail(xs), n - 1);
 }
+
+function list_max(xs) {
+    return accumulate((x, y) => math_max(x, y),
+                      -Infinity,
+                      xs);
+}
+
+function list_min(xs) {
+    return accumulate((x, y) => math_min(x, y),
+                      Infinity,
+                      xs);
+}
+
+function list_sum(xs) {
+    return accumulate((x, y) => x + y,
+                      0,
+                      xs);
+}
