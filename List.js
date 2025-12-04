@@ -27,3 +27,16 @@ function list_sum(xs) {
                       0,
                       xs);
 }
+
+function same(xs) {
+    const a = head(xs);
+    return accumulate((x, y) => (x === a) && y,
+                      true,
+                      tail(xs));
+}
+
+function diff(xs) {
+    return is_null(xs)
+        ? true
+        : is_null(member(head(xs), tail(xs))) && diff(tail(xs));
+}

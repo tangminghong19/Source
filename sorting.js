@@ -52,3 +52,11 @@ function list_merge_sort(xs) {
                      list_merge_sort(drop(xs, mid)));
     }
 }
+
+function list_quicksort(xs) {
+    if (is_null(xs)) {
+        return null;
+    } else {
+        
+    }
+} 
